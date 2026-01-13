@@ -1,0 +1,15 @@
+:root {
+  --bg-main: #0d0d0d;
+  --bg-card: #1a1a1a;
+  --bg-panel: #141414;
+  --text-main: #ffffff;
+  --text-muted: #b5b5b5;
+  --accent: #ffd700; /* kolorystyka kina */
+}
+
+body {
+  background-color: #000; /* Ustawia tło na czarne */
+  color: #fff;            /* Ustawia domyślny kolor tekstu na biały, żeby był widoczny */
+  margin: 0;              /* Usuwa domyślne marginesy przeglądarki */
+  min-height: 100vh;      /* Zapewnia, że tło pokrywa co najmniej całą wysokość ekranu */
+}

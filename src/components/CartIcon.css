@@ -1,0 +1,19 @@
+.cart-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.cart-btn:hover:not(:disabled) {
+  transform: scale(1.25)
+}

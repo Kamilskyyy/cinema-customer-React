@@ -1,0 +1,39 @@
+.movie-card {
+  display: grid;
+  grid-template-columns: 1.6fr 1.4fr;
+  gap: 32px;
+  padding: 24px;
+  margin-bottom: 32px;
+  background: var(--bg-card);
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.05);
+  height: auto;
+  overflow: visible;
+  align-items: stretch;
+ 
+}
+
+.movie-info h2 {
+  margin: 0 0 12px;
+  font-size: 26px;
+  color: var(--text-main);
+}
+
+.movie-info p {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.movie-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.movie-info li {
+  margin-bottom: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--text-main);
+}

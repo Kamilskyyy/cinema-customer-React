@@ -1,0 +1,62 @@
+.bar-offer-page {
+  padding: 24px;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.bar-offer-page h1 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+/* ERROR */
+.bar-offer-page .error {
+  color: var(--accent);
+  background: rgba(229, 9, 20, 0.15);
+  padding: 10px 14px;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+/* KOLUMNY */
+.bar-columns {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* POJEDYNCZA KOLUMNA */
+.bar-column {
+  background: var(--bg-card);
+  border-radius: 18px;
+  padding: 20px;
+  min-width: 220px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* TYTUŁ KATEGORII */
+.bar-column h3 {
+  margin-bottom: 16px;
+  color: var(--accent);
+  font-size: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 8px;
+}
+
+/* POZYCJA */
+.bar-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 15px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+.bar-item:last-child {
+  border-bottom: none;
+}
+
+/* CENA */
+.bar-item strong {
+  color: #fff;
+}

@@ -1,0 +1,132 @@
+.mytickets-page {
+  padding: 24px;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.mytickets-page h1 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+/* INFO */
+.mytickets-info {
+  padding: 40px;
+  text-align: center;
+  color: #aaa;
+}
+
+/* ERROR */
+.mytickets-page .error {
+  color: var(--accent);
+  background: rgba(229, 9, 20, 0.15);
+  padding: 10px 14px;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+/* LISTA */
+.tickets-list {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+}
+
+/* KARTA */
+.ticket-card {
+  background: var(--bg-card);
+  border-left: 5px solid var(--accent);
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.ticket-card:hover {
+  transform: translateY(-2px);
+}
+
+/* HEADER */
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.ticket-number {
+  font-size: 16px;
+  font-weight: 600;
+  color: #888;
+}
+
+/* STATUS */
+.ticket-status {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* TYTUŁ FILMU */
+.ticket-movie-title {
+  font-size: 22px; 
+  font-weight: 800;
+  color: #fff;
+  margin: 10px 0;
+  letter-spacing: 0.5px;
+}
+
+/* SZCZEGÓŁY (Data, Sala) */
+.ticket-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 17px;    
+  color: #ddd;        
+}
+
+.ticket-details div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticket-details span {
+  font-size: 20px;   
+}
+
+/* STATUSY */
+.status-zakupiony .ticket-status {
+  background: rgba(0, 200, 0, 0.2);
+  color: #6bff6b;
+}
+
+.status-wykorzystany {
+  opacity: 0.55;
+}
+
+.status-wykorzystany .ticket-status {
+  background: rgba(120, 120, 120, 0.25);
+  color: #ccc;
+}
+
+.status-anulowany {
+  opacity: 0.45;
+}
+
+.status-anulowany .ticket-status {
+  background: rgba(229, 9, 20, 0.25);
+  color: var(--accent);
+}
+
+/* BODY */
+.ticket-body {
+  display: grid;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.ticket-body strong {
+  color: #fff;
+}

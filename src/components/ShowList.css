@@ -1,0 +1,55 @@
+.shows {
+  background: var(--bg-panel);
+  border-radius: 14px;
+  padding: 20px;
+  height: auto;
+  align-self: start;
+}
+
+.shows h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--accent);
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+
+.show-row {
+  display: grid;
+  grid-template-columns: 40px 1fr 1.2fr;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.show-row:last-child {
+  border-bottom: none;
+}
+
+.show-row div {
+  color: var(--text-main);
+}
+
+.show-row small {
+  color: var(--text-muted);
+}
+
+.shows button {
+  margin-top: 20px;
+  margin-bottom: 0;
+  width: 100%;
+  padding: 12px;
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.shows button:hover {
+  opacity: 0.8;
+}
+
+
