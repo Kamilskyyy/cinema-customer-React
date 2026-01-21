@@ -1,3 +1,4 @@
+/* ===== HEADER GŁÓWNY ===== */
 .header {
   position: sticky;
   top: 0;
@@ -5,67 +6,76 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 32px;
+  padding: 1.2rem 1%;
   background: #000;
   color: #fff;
 }
 
+/* ===== LOGO ===== */
 .logo {
-  font-size: 22px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  border: 4px dotted var(--accent);
-  padding: 6px 12px;
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+  letter-spacing: 0.10em;
+  border: 0.25rem dotted var(--accent);
+  padding: 0.2em 0.4em;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
 }
 
+/* ===== NAWIGACJA ===== */
 .nav {
   display: flex;
-  gap: 32px;
+  gap: 2vw;
 }
 
 .nav-link {
-  color: #888;
+  color: var(--text-muted);
   text-decoration: none;
-  font-size: 24px;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
   font-weight: 600;
   position: relative;
-  padding-bottom: 4px;
+  padding-bottom: 0.1em;
   transition: color 0.2s ease;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
 }
 
-/* hover */
 .nav-link:hover {
-  color: #fff;
+  color: var(--text-main);
 }
 
-/* AKTYWNA STRONA */
+/* ===== AKTYWNA STRONA ===== */
 .nav-link.active {
   color: var(--accent);
   font-weight: 800;
-  font-size: 26px;
 }
 
 .nav-link.active::after {
   content: '';
   position: absolute;
   left: 0;
-  bottom: -6px;
+  bottom: -0.2em;
   width: 100%;
-  height: 2px;
-  background: #ffd700;
+  height: 0.15em;
+  background: var(--accent);
 }
 
+/* ===== SEKCJA UŻYTKOWNIKA ===== */
 .user {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 1rem;
 }
 
 .username {
-  font-size: 14px;
+  font-size: clamp(0.8rem, 1.6vw, 1.4rem);
   opacity: 0.9;
+  white-space: nowrap;
 }
 
+/* ===== PRZYCISKI ===== */
 .login-btn,
 .logout-btn {
   background: var(--accent);
@@ -73,9 +83,11 @@
   color: #000;
   cursor: pointer;
   border-radius: 4px;
-  padding: 10px 24px;
-  font-size: 16px;         
-  border-radius: 8px; 
+  padding: 0.8em 1.5em;
+  font-size: clamp(0.9rem, 1.3vw, 1.1rem);
+  font-weight: 600;
+  border-radius: 0.6rem;      
+  transition: opacity 0.2s ease;
 }
 
 .login-btn:hover,

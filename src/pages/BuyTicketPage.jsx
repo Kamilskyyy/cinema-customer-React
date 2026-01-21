@@ -1,11 +1,14 @@
-import { useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useEffect, useState, useContext } from 'react'
+import { useParams, useNavigate } from 'react-router-dom'
 import { getPriceList, buyTicket } from '../api/tickets'
 import { getSeansInfo } from '../api/seans'
+import { AuthContext } from '../context/AuthContext'
 import PurchaseSuccessModal from '../components/PurchaseSuccessModal'
 import './BuyTicketPage.css'
 
 export default function BuyTicketPage() {
+  const navigate = useNavigate()
+  const { user } = useContext(AuthContext)   
   const { seansId } = useParams()
 
   const [prices, setPrices] = useState([])
@@ -20,6 +23,12 @@ export default function BuyTicketPage() {
     getPriceList(seansId).then(setPrices)
     getSeansInfo(seansId).then(setSeans)
   }, [seansId])
+
+  useEffect(() => {
+  if (!user) {
+    navigate('/', { replace: true })
+  }
+}, [user, navigate])
 
   const normalPrice = prices.find(p => p.CENA_NORMALNY)?.CENA_NORMALNY
   const discountList = prices.filter(p => p.ZNIZKAID)
@@ -40,6 +49,11 @@ export default function BuyTicketPage() {
   const limitReached = totalTickets >= freeSeats
 
   function handleBuy() {
+    if (!user) {
+    navigate('/repertoire')
+    return
+    }
+
     buyTicket({
       seansId,
       paymentType: payment === 'Przelew' ? 'Przelew' : 'Kasa',

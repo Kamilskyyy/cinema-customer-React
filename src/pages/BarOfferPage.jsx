@@ -47,6 +47,7 @@ export default function BarOfferPage() {
           </div>
         ))}
       </div>
+      <br></br><p>Informujemy, że wszystkie produkty oferowane w naszym barze są konfekcjonowane 😊<br></br>Dbając o jakość, bezpieczeństwo oraz wygodę naszych gości, w sprzedaży znajdują się wyłącznie produkty gotowe do bezpośredniego spożycia.</p>
     </div>
   )
 }

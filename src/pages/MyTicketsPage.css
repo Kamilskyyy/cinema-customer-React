@@ -1,17 +1,17 @@
 .mytickets-page {
-  padding: 24px;
+  padding: 0.5%;
   background: var(--bg-main);
   color: var(--text-main);
 }
 
 .mytickets-page h1 {
-  margin-bottom: 24px;
-  font-size: 28px;
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 4vw, 4rem);
 }
 
 /* INFO */
 .mytickets-info {
-  padding: 40px;
+  padding: 2.5%;
   text-align: center;
   color: #aaa;
 }
@@ -20,24 +20,24 @@
 .mytickets-page .error {
   color: var(--accent);
   background: rgba(229, 9, 20, 0.15);
-  padding: 10px 14px;
-  border-radius: 8px;
+  padding: 1.5% 2%;
+  border-radius: 0.8rem;
   width: fit-content;
 }
 
 /* LISTA */
 .tickets-list {
   display: grid;
-  gap: 20px;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 0.6em;
+  grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr));
 }
 
 /* KARTA */
 .ticket-card {
   background: var(--bg-card);
   border-left: 5px solid var(--accent);
-  border-radius: 12px;
-  padding: 20px 24px;
+  border-radius: 0.8rem;
+  padding: 3% 3.5%;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
   transition: transform 0.15s ease, opacity 0.15s ease;
 }
@@ -51,29 +51,29 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 12px;
+  margin-bottom: 1.5%;
 }
 
 .ticket-number {
-  font-size: 16px;
+  font-size: 1.15rem;
   font-weight: 600;
   color: #888;
 }
 
 /* STATUS */
 .ticket-status {
-  padding: 6px 14px;
-  border-radius: 999px;
-  font-size: 14px;
+  padding: 1.75% 2%;
+  border-radius: 50%;
+  font-size: 0.85rem;
   font-weight: 600;
 }
 
 /* TYTUŁ FILMU */
 .ticket-movie-title {
-  font-size: 22px; 
+  font-size: 1.25rem; 
   font-weight: 800;
   color: #fff;
-  margin: 10px 0;
+  margin: 2% 0;
   letter-spacing: 0.5px;
 }
 
@@ -81,19 +81,19 @@
 .ticket-details {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  font-size: 17px;    
+  gap: 0.5em;
+  font-size: 0.95rem;    
   color: #ddd;        
 }
 
 .ticket-details div {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.5em;
 }
 
 .ticket-details span {
-  font-size: 20px;   
+  font-size: 1rem;   
 }
 
 /* STATUSY */
@@ -123,8 +123,8 @@
 /* BODY */
 .ticket-body {
   display: grid;
-  gap: 6px;
-  font-size: 15px;
+  gap: 0.5em;
+  font-size: 0.95rem; 
 }
 
 .ticket-body strong {

@@ -1,15 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 :root {
+  /* Kolory */
   --bg-main: #0d0d0d;
   --bg-card: #1a1a1a;
   --bg-panel: #141414;
+
   --text-main: #ffffff;
   --text-muted: #b5b5b5;
-  --accent: #ffd700; /* kolorystyka kina */
+
+  --accent: #ffd700;       /* złoty kina */
+  --accent-hover: #ffea70;
+  --danger: #ff5555;
+  --success: #3ddc84;
+
+  /* Typografia */
+  --font-main: 'Inter', system-ui, sans-serif;
+
+  /* Skala fontów */
+  --fs-h1: 2.4rem;
+  --fs-h2: 1.8rem;
+  --fs-h3: 1.3rem;
+  --fs-base: 1rem;
+  --fs-small: 0.85rem;
+
+  /* Odstępy */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  /* Zaokrąglenia */
+  --radius-sm: 0.4rem;
+  --radius-md: 0.7rem;
+  --radius-lg: 1rem;
+
+  /* Cienie */
+  --shadow-soft: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px; /* baza dla rem */
 }
 
 body {
-  background-color: #000; /* Ustawia tło na czarne */
-  color: #fff;            /* Ustawia domyślny kolor tekstu na biały, żeby był widoczny */
-  margin: 0;              /* Usuwa domyślne marginesy przeglądarki */
-  min-height: 100vh;      /* Zapewnia, że tło pokrywa co najmniej całą wysokość ekranu */
+  margin: 0;
+  min-height: 100vh;
+
+  background-color: var(--bg-main);
+  color: var(--text-main);
+
+  font-family: var(--font-main);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Globalne elementy */
+
+h1, h2, h3 {
+  margin: 0 0 var(--space-sm) 0;
+  font-weight: 600;
+}
+
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+
+p {
+  margin: 0 0 var(--space-sm) 0;
+  color: var(--text-muted);
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
 }

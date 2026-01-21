@@ -10,8 +10,7 @@ export default function CartIcon({ disabled, seansId }) {
       disabled={disabled}
       title={disabled ? 'Zaloguj się aby zarezerwować' : 'Kup bilet'}
       onClick={() => navigate(`/zakup-biletu/${seansId}`)}
-      style={{ opacity: disabled ? 0.3 : 1 }}
-    >🛒
+    ><span>🛒</span>
     </button>
   )
 }

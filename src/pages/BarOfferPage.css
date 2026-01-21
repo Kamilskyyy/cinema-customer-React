@@ -1,54 +1,54 @@
 .bar-offer-page {
-  padding: 24px;
+  padding: 0.5%;
   background: var(--bg-main);
   color: var(--text-main);
 }
 
 .bar-offer-page h1 {
-  margin-bottom: 24px;
-  font-size: 28px;
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 4vw, 4rem);
 }
 
 /* ERROR */
 .bar-offer-page .error {
   color: var(--accent);
   background: rgba(229, 9, 20, 0.15);
-  padding: 10px 14px;
-  border-radius: 8px;
+  padding: 0.8% 0.9%;
+  border-radius: 0.8rem;
   width: fit-content;
 }
 
 /* KOLUMNY */
 .bar-columns {
-  display: flex;
-  gap: 30px;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3%;
 }
 
 /* POJEDYNCZA KOLUMNA */
 .bar-column {
   background: var(--bg-card);
-  border-radius: 18px;
-  padding: 20px;
-  min-width: 220px;
+  border-radius: 1.4rem;
+  padding: 3%;
+  min-width: 30%;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
 }
 
 /* TYTUŁ KATEGORII */
 .bar-column h3 {
-  margin-bottom: 16px;
+  margin-bottom: 1%;
   color: var(--accent);
-  font-size: 20px;
+  font-size: clamp(1.25rem, 2vw, 1.8rem);
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  padding-bottom: 8px;
+  padding-bottom: 0.2%;
 }
 
 /* POZYCJA */
 .bar-item {
   display: flex;
   justify-content: space-between;
-  padding: 8px 0;
-  font-size: 15px;
+  padding: 0.3em 0;
+  font-size: 1.15rem;
   border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
 }
 
